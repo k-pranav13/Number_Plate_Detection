@@ -1,0 +1,6 @@
+train: C:/Users/347224/Downloads/NumberPlate/yolo_dataset/images/train
+val:   C:/Users/347224/Downloads/NumberPlate/yolo_dataset/images/val
+test:  C:/Users/347224/Downloads/NumberPlate/yolo_dataset/images/test
+
+names:
+  0: number_plate
